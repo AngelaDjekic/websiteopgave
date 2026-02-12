@@ -1,0 +1,85 @@
+@font-face {
+  font-family: "Cabin";
+  src: url("../fonts/Cabin-VariableFont_wdth,wght.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/Montserrat-VariableFont_wght.woff") format("woff");
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: rgb(237, 217, 229);
+}
+
+main {
+  flex: 1;
+}
+
+header,
+nav {
+  font-family: "Cabin", sans-serif;
+  font-size: large;
+  padding: 1rem;
+  background-color: #b9b9b9;
+}
+nav ul {
+  display: flex;
+  justify-content: space-evenly;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+main {
+  font-family: "Montserrat", sans-serif;
+  padding: 1.5rem;
+}
+
+h1 {
+  font-family: "Cabin", sans-serif;
+  margin-top: 0;
+}
+
+h2 {
+  font-weight: 600;
+  word-spacing: 0.5rem;
+  margin-top: 2rem;
+}
+
+p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+footer {
+  padding: 1rem;
+  background-color: #b9b9b9;
+}
+.cta-btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+
+  background-color: #222;
+  color: #fff;
+  text-decoration: none;
+
+  font-family: "Cabin", sans-serif;
+  font-weight: 600;
+
+  border-radius: 4px;
+}
